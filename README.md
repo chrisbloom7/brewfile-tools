@@ -130,6 +130,12 @@ anything machine-specific.
 The command resolves `libexec/brewfile/` relative to its real path, following symlinks, so the same
 file works from a checkout, `./install` and a Homebrew `libexec`.
 
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), the
+[Code of Conduct](CODE_OF_CONDUCT.md), [SUPPORT.md](SUPPORT.md) for where to ask questions and
+[SECURITY.md](SECURITY.md) for reporting a vulnerability.
+
 ## License
 
 [MIT](LICENSE)
